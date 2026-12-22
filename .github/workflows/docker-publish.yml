@@ -4,7 +4,7 @@ name: Build and Push Application Image
 on:
   push:
     branches:
-      - main
+      - Main
 
 jobs:
   build-and-push:
